@@ -1,0 +1,42 @@
+.maincard {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 60vh;
+  background-color: #f1f5f9;
+}
+
+.card {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+
+.count h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  color: #000;   
+}
+
+.btns {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.cardbtn {
+  padding: 8px 16px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  background-color: #22c55e;
+  color: #fff;
+  cursor: pointer;
+}
+
+.cardbtn:hover {
+  background-color: #16a34a;
+}
